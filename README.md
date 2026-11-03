@@ -7,6 +7,12 @@ A 2D solidification solver written from scratch in **modern Fortran (F90)**. It 
 
 ---
 
+## Demo: Dendrite growth under forced convection
+
+
+
+A single equiaxed dendrite grows from a nucleus at the centre of an undercooled Al–Cu melt while liquid flows in from the left. The incoming flow carries rejected solute downstream, so the upstream arms grow faster and longer while the downstream arms are slowed by solute build-up. The result is the asymmetric morphology typical of solidification under convection, which comes from the full two-way coupling between the CA interface tracking and the LBM flow, solute and heat solvers.
+
 ## Physics and numerical methods
 
 | Component | Method |
